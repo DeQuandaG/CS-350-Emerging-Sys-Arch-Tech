@@ -1,31 +1,41 @@
 # CS 350: Emerging Systems Architectures and Technologies
 
+**DeQuanda G. Defoe**
+
+## Selected Portfolio Artifacts
+
+- Smart Thermostat Completed Python Code
+- Final Architecture Recommendation Report
+- Supporting State Machine Diagrams (PDF and Draw.io)
+
 ## Project Overview
 
-Throughout CS 350, I worked with a Raspberry Pi to develop embedded systems that integrate hardware and software. The two artifacts I selected for my Computer Science portfolio are my Smart Thermostat Final Project and my Temperature and Humidity Sensor Integration Project. These projects demonstrate my ability to program hardware components, work with sensors, and troubleshoot embedded systems.
+Throughout CS 350, I worked with a Raspberry Pi to develop an embedded smart thermostat prototype for SysTec. The project focused on developing a system capable of monitoring room temperature, adjusting temperature settings, and switching between OFF, HEAT, and COOL modes. The thermostat incorporated a temperature and humidity sensor, physical buttons, LED indicators, and a 16x2 LCD display. Serial communication was also implemented to transmit thermostat information to a simulated server.
 
-The Smart Thermostat Project focused on developing a system capable of monitoring temperature and switching between heating, cooling, and off modes. The system used a Raspberry Pi, physical buttons, LEDs, and an LCD display to communicate the thermostat's operating status. The Temperature and Humidity Sensor Integration Project focused on connecting environmental sensors to the Raspberry Pi and using Python to retrieve and display sensor information. Both projects helped me understand how software communicates with physical hardware to perform specific tasks.
+The second artifact is my Final Architecture Recommendation Report, which compares the Raspberry Pi 4B, Microchip PIC32MZ-W1, and NXP RW612. I evaluated these technologies based on their hardware capabilities, memory, connectivity, power consumption considerations, and suitability for a connected thermostat. I recommended evaluating the NXP RW612 for production while continuing to use the Raspberry Pi for prototype testing.
 
 ## What Did I Do Particularly Well?
 
-One area where I performed particularly well was troubleshooting hardware connections and testing my code. During the Smart Thermostat Project, I successfully configured the Raspberry Pi to display heating and cooling modes and respond to button inputs. I also demonstrated persistence when resolving wiring and software issues. These experiences improved my confidence in working with hardware and understanding how different components interact.
+I performed particularly well in integrating hardware and software components and troubleshooting issues throughout the development process. I successfully demonstrated the thermostat's heating and cooling modes and developed the logic responsible for temperature adjustments and LED behavior. I also created a state machine diagram to illustrate how the thermostat transitions between operating modes. Additionally, my architecture recommendation report demonstrated my ability to evaluate different technologies and recommend a solution based on business and technical requirements.
 
 ## Where Could I Improve?
 
-One area I could improve is my ability to identify hardware and software issues more efficiently. Some challenges involved wiring configurations, sensor communication, and making sure the LCD displayed the expected information. In future projects, I would focus on testing individual components before integrating them into a complete system. I would also improve my documentation so that troubleshooting steps and system configurations are easier to follow.
+One area I could improve is my ability to identify and resolve hardware and software issues more efficiently. Throughout the course, I encountered challenges involving wiring configurations, sensor communication, and LCD functionality. In future projects, I would implement more structured testing procedures and verify each component individually before integrating the entire system. I would also like to expand my knowledge of cloud connectivity, embedded system security, and wireless communication.
 
 ## What Tools and Resources Am I Adding to My Support Network?
 
-Through this course, I gained experience using Raspberry Pi hardware, Python programming, GPIO interfaces, sensors, and LCD displays. I also became more familiar with technical documentation, course lab guides, and debugging techniques. These resources will support my future coursework and help me approach unfamiliar technologies more confidently.
+Throughout this course, I gained experience using Raspberry Pi, Python, GPIO Zero, I2C, UART, and state machine programming. I also utilized Draw.io to create system diagrams and GitHub to document and showcase my work. Technical documentation from Raspberry Pi, Adafruit, Microchip, and NXP provides additional resources that I can reference when developing future embedded systems.
 
-## What Skills Will Transfer to Other Projects or Coursework?
+## What Skills Will Be Particularly Transferable to Other Projects or Coursework?
 
-The most transferable skills I developed include Python programming, hardware and software integration, troubleshooting, testing, and problem-solving. I also gained a stronger understanding of how embedded systems operate and how hardware architecture affects software functionality. These skills can be applied to software engineering, automation, Internet of Things (IoT) applications, and future computer science projects.
+The most transferable skills I developed include Python programming, hardware and software integration, debugging, system architecture analysis, technical documentation, and problem-solving. I also gained experience evaluating technologies based on functional requirements and understanding how hardware decisions affect application performance. These skills will be valuable in future software engineering, Internet of Things, automation, and system design projects.
 
 ## How Did I Make This Project Maintainable, Readable, and Adaptable?
 
-I focused on organizing my Python code into manageable sections and using descriptive names to make the program easier to understand. Separating different hardware functions and control logic made it easier to identify problems and make adjustments during testing. The thermostat's operating modes and hardware interactions were designed so that individual components could be modified without redesigning the entire system. Moving forward, I would continue improving code comments, documentation, and testing procedures to make future projects easier to maintain and expand.
+The thermostat code uses descriptive variable and function names, comments, classes, and separate methods to organize its functionality. The state machine separates the thermostat's operating modes, making its behavior easier to understand and modify. The LCD management, temperature readings, LED controls, and serial communication are organized into distinct functions and methods.
+
+Additionally, the state machine diagrams provide a visual representation of the system's behavior, while the architecture recommendation report documents technical considerations for future development. Together, these resources make the project easier to understand, maintain, and adapt to different hardware platforms.
 
 ## Conclusion
 
-CS 350 helped me develop a better understanding of emerging systems architectures and the relationship between software and hardware. Completing these projects challenged me to apply programming concepts in a physical environment rather than only through traditional software applications. The experience strengthened my technical knowledge, adaptability, and problem-solving abilities, which will be valuable as I continue pursuing my bachelor's degree in Computer Science with a concentration in Software Engineering.
+CS 350 strengthened my understanding of embedded systems and the relationship between hardware architecture and software development. Completing the smart thermostat project allowed me to apply programming concepts to a physical system while developing practical troubleshooting and system design skills. These experiences will benefit me as I continue pursuing my bachelor's degree in Computer Science with a concentration in Software Engineering and work toward a career in technology.
